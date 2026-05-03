@@ -1,0 +1,32 @@
+# Data — too large for git
+data/*.csv
+!data/dataset_sample.csv
+
+# Trained models
+results/models/
+*.pkl
+*.joblib
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Claude Code internals
+.claude/
+
+# Course brief (not our work)
+BIM432 NLP Project_2026.pdf
+NLP_Project.pdf

@@ -1,0 +1,11 @@
+{
+  "logreg": {
+    "roc_auc": 0.99990724
+  },
+  "linear_svm": {
+    "roc_auc": 0.99995246
+  },
+  "naive_bayes": {
+    "roc_auc": 0.9980030099999999
+  }
+}
